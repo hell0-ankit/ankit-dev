@@ -39,7 +39,7 @@ export default function ServiceDetail() {
               <div className="mt-8 max-w-3xl">
                 <p className="label">Service details</p>
                 <h1 className="my-3 text-4xl md:text-5xl lg:text-6xl">{service.title}</h1>
-                <p className="max-w-2xl text-lg leading-8 text-slate-200">{service.summary}</p>
+                <p className="description max-w-2xl leading-7 text-slate-200">{service.summary}</p>
                 <div className="mt-5 flex flex-wrap gap-2" aria-label={`${service.title} highlights`}>
                   {service.tags.map((tag) => (
                     <span key={tag} className="rounded-full border border-cyan-300/35 bg-site-body/70 px-3 py-1.5 text-sm font-semibold text-cyan-100 backdrop-blur-sm">
@@ -59,10 +59,10 @@ export default function ServiceDetail() {
               <div>
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-400">Overview</p>
                 <h2 className="mt-3 text-3xl">A solution shaped around your goals</h2>
-                <p className="mt-4 max-w-3xl text-base leading-7 text-slate-300">{service.overview}</p>
+                <p className="description mt-4 max-w-3xl leading-7 text-slate-300">{service.overview}</p>
                 <div className="mt-8 border-l-2 border-cyan-400/50 pl-5">
                   <h3 className="text-lg font-semibold text-white">Who this is for</h3>
-                  <p className="mt-2 leading-7 text-slate-400">{service.bestFor}</p>
+                  <p className="description mt-2 leading-7 text-slate-400">{service.bestFor}</p>
                 </div>
               </div>
 
@@ -70,7 +70,7 @@ export default function ServiceDetail() {
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-400">What’s included</p>
                 <ul className="mt-5 space-y-4">
                   {service.included.map((item) => (
-                    <li key={item} className="flex items-start gap-3 border-b border-slate-800 pb-4 text-sm leading-6 text-slate-300 last:border-0">
+                    <li key={item} className="description flex items-start gap-3 border-b border-slate-800 pb-4 leading-6 text-slate-300 last:border-0">
                       <span aria-hidden="true" className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-cyan-400/10 text-xs font-bold text-cyan-300">✓</span>
                       {item}
                     </li>
@@ -86,7 +86,7 @@ export default function ServiceDetail() {
                     <li key={title} className="border-t border-slate-700 pt-4">
                       <span className="number-badge">{String(stepIndex + 1).padStart(2, "0")}</span>
                       <h3 className="mt-2 text-lg text-white">{title}</h3>
-                      <p className="mt-2 text-sm leading-6 text-slate-400">{description}</p>
+                      <p className="description mt-2 leading-6 text-slate-400">{description}</p>
                     </li>
                   ))}
                 </ol>
@@ -95,8 +95,8 @@ export default function ServiceDetail() {
               <div className="border-t border-slate-800 pt-6">
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-400">Before we start</p>
                 <h2 className="mt-3 text-2xl">What to have ready</h2>
-                <p className="mt-3 leading-7 text-slate-400">{service.need}</p>
-                <p className="mt-3 text-sm leading-6 text-slate-500">
+                <p className="description mt-3 leading-7 text-slate-400">{service.need}</p>
+                <p className="description mt-3 leading-6 text-slate-500">
                   You don’t need everything ready to get in touch. We can clarify the scope and materials together.
                 </p>
               </div>
@@ -114,7 +114,7 @@ export default function ServiceDetail() {
               <div>
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-400">Sample document</p>
                 <h2 className="mt-2 text-xl text-white">Sample quotation</h2>
-                <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-400">
+                <p className="description mt-2 max-w-2xl leading-6 text-slate-400">
                   This is a sample quotation for reference, not pricing for this specific service. Final scope and pricing are confirmed after discussing your project.
                 </p>
               </div>

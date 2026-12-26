@@ -32,15 +32,18 @@ export default function Layout() {
 
   return (
     <>
-      <header className="border-b border-slate-800/60 bg-site-header">
-        <nav className="relative mx-auto flex h-[104px] max-w-6xl items-center px-5">
+      <header className="sticky top-0 z-50 border-b border-slate-800/60 bg-site-header">
+        <nav className="relative mx-auto flex h-20 max-w-6xl items-center px-5">
           <Link to="/" className="flex shrink-0 items-center gap-3 font-display text-xl font-bold text-white">
             <span className="flex h-10 w-10 items-center justify-center rounded-lg border-2 border-blue-500/80 bg-site-brand text-cyan-300 shadow-brand-mark">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-6 w-6">
                 <path d="m8.5 7-4 5 4 5M15.5 7l4 5-4 5M13.5 4l-3 16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
             </span>
-            <span><span className="text-white">Ankit</span><span className="text-cyan-400">.dev</span></span>
+            <span className="flex flex-col">
+              <span><span className="text-white">Ankit</span><span className="text-cyan-400">.dev</span></span>
+              <span className="mt-1 text-[10px] font-medium leading-none tracking-wide text-slate-400">Building Digital Experiences</span>
+            </span>
           </Link>
 
           <button
@@ -65,7 +68,7 @@ export default function Layout() {
 
           <div
             id="primary-navigation"
-            className={`${open ? "flex" : "hidden"} absolute left-0 right-0 top-full z-50 max-h-[calc(100vh-104px)] flex-col gap-1 overflow-y-auto border-b border-slate-800 bg-site-header px-5 py-5 lg:relative lg:left-auto lg:right-auto lg:top-auto lg:ml-auto lg:max-h-none lg:flex lg:flex-row lg:items-center lg:gap-8 lg:overflow-visible lg:border-0 lg:bg-transparent lg:px-0 lg:py-0`}
+            className={`${open ? "flex" : "hidden"} absolute left-0 right-0 top-full z-50 max-h-[calc(100vh-80px)] flex-col gap-1 overflow-y-auto border-b border-slate-800 bg-site-header px-5 py-5 lg:relative lg:left-auto lg:right-auto lg:top-auto lg:ml-auto lg:max-h-none lg:flex lg:flex-row lg:items-center lg:gap-8 lg:overflow-visible lg:border-0 lg:bg-transparent lg:px-0 lg:py-0`}
           >
             <NavLink to="/" end className={navLinkClass}>Home</NavLink>
             <NavLink to="/about" className={navLinkClass}>About</NavLink>
@@ -143,14 +146,14 @@ export default function Layout() {
                 href={site.resume || "/ankit_singh.pdf"}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex h-12 items-center justify-center gap-2 rounded-xl border border-white/10 bg-site-control px-5 font-semibold text-slate-100 transition hover:border-cyan-400/60"
+                className="flex h-10 items-center justify-center gap-2 rounded-lg border border-white/10 bg-site-control px-4 text-sm font-semibold text-slate-100 transition hover:border-cyan-400/60"
               >
-                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5 text-cyan-300">
+                <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-4 w-4 text-cyan-300">
                   <path d="M12 3v12m0 0 5-5m-5 5-5-5M5 16v3h14v-3" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
                 Resume
               </a>
-              <Link className="flex h-12 items-center justify-center rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-6 font-bold text-white shadow-primary-action transition hover:-translate-y-0.5 hover:brightness-110" to="/contact">
+              <Link className="flex h-10 items-center justify-center rounded-lg bg-gradient-to-r from-blue-600 to-blue-500 px-4 text-sm font-bold text-white shadow-primary-action transition hover:-translate-y-0.5 hover:brightness-110" to="/contact">
                 Start a Project
               </Link>
             </div>
@@ -169,9 +172,12 @@ export default function Layout() {
                     <path d="m8.5 7-4 5 4 5M15.5 7l4 5-4 5M13.5 4l-3 16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
                 </span>
-                <span>Ankit<span className="text-cyan-400">.dev</span></span>
+                <span className="flex flex-col">
+                  <span>Ankit<span className="text-cyan-400">.dev</span></span>
+                  <span className="mt-1 text-[10px] font-medium leading-none tracking-wide text-slate-400">Building Digital Experiences</span>
+                </span>
               </Link>
-              <p className="max-w-xs text-sm leading-6 text-slate-400">
+              <p className="description max-w-xs leading-6 text-slate-400">
                 Building thoughtful digital experiences for businesses ready to grow.
               </p>
               <span className="mt-5 inline-flex items-center gap-2 rounded-full border border-emerald-400/20 bg-emerald-400/5 px-3 py-1.5 text-xs font-medium text-emerald-300">
@@ -205,8 +211,8 @@ export default function Layout() {
 
             <div>
               <h2 className="mb-3 text-sm font-semibold text-white">Have a project in mind?</h2>
-              <p className="mb-5 text-sm leading-6 text-slate-400">Let’s talk about what you’re planning and how I can help.</p>
-              <Link className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 px-5 py-3 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-cyan-500/20" to="/contact">
+              <p className="description mb-5 leading-6 text-slate-400">Let’s talk about what you’re planning and how I can help.</p>
+              <Link className="inline-flex h-10 items-center justify-center gap-2 rounded-lg bg-gradient-to-r from-blue-600 to-cyan-500 px-4 py-0 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-cyan-500/20" to="/contact">
                 Start a Project
                 <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" className="h-4 w-4">
                   <path d="M3 10h13m-5-5 5 5-5 5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />

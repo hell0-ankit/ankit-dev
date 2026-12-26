@@ -8,7 +8,7 @@ const Heading = ({ label, title, description }) => (
   <div className="mb-10 text-center">
     <p className="label">{label}</p>
     <h2 className="text-3xl md:text-4xl">{title}</h2>
-    {description && <p className="mx-auto mt-4 max-w-3xl text-slate-400">{description}</p>}
+    {description && <p className="description mx-auto mt-4 max-w-3xl text-slate-400">{description}</p>}
   </div>
 );
 
@@ -16,7 +16,7 @@ const aboutFeatures = [
   {
     title: "3+ Years Experience",
     description: "Proven track record delivering successful freelance web projects.",
-    iconSrc: "/images/icons/3-years_experience.png",
+    iconSrc: "/images/icons/experience.png",
   },
   {
     title: "On-Time Delivery",
@@ -88,7 +88,7 @@ export default function Home() {
         <div>
           <p className="label !mb-5">Taking new freelance projects</p>
           <h1 className="text-4xl md:text-6xl">I Build Fast, Modern Websites for <span className="grad">Growing Businesses.</span></h1>
-          <p className="my-6 text-lg text-slate-400">Hi, I'm Ankit—I help startups and local businesses go online with clean informative websites, CMS setups, and scalable e-commerce stores.</p>
+          <p className="description my-6 leading-7 text-slate-400">Hi, I'm Ankit—I help startups and local businesses go online with clean informative websites, CMS setups, and scalable e-commerce stores.</p>
           <div className="flex flex-wrap gap-3">
             <Link className="btn" to="/contact#contact">Let's Talk</Link>
           </div>
@@ -122,7 +122,7 @@ export default function Home() {
             <h2 className="text-3xl leading-tight sm:text-4xl lg:text-5xl">
               Turning Business Ideas Into <span className="grad">Fast, Reliable Websites.</span>
             </h2>
-            <p className="my-5 max-w-xl text-base leading-7 text-slate-300 md:text-lg">
+            <p className="description my-5 max-w-xl leading-7 text-slate-300">
               Hi, I'm Ankit Singh, a freelance web developer with 3+ years of industry experience. I have successfully delivered a wide range of freelance web projects for businesses and individuals, focusing on clean design, smooth performance, and on-time delivery.
             </p>
           </div>
@@ -131,8 +131,8 @@ export default function Home() {
             {aboutFeatures.map((feature) => (
               <article key={feature.title} className="rounded-xl border border-slate-700/70 bg-slate-900/75 p-4 transition hover:border-cyan-400/40">
                 {feature.iconSrc ? (
-                  <span className="mb-3 flex h-[70px] w-[70px] items-center justify-center rounded-full border border-cyan-400/30 bg-cyan-400/5">
-                    <img src={feature.iconSrc} alt="" className="h-[50px] w-[50px] object-contain" />
+                  <span className="mb-3 flex h-[60px] w-[60px] items-center justify-center rounded-full border border-cyan-400/30 bg-cyan-400/5">
+                    <img src={feature.iconSrc} alt="" className="h-[50px] w-[50px] p-2 object-contain" />
                   </span>
                 ) : (
                   <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="mb-3 h-6 w-6 text-cyan-300">
@@ -140,7 +140,7 @@ export default function Home() {
                   </svg>
                 )}
                 <h3 className="mb-1 text-sm font-semibold leading-5">{feature.title}</h3>
-                <p className="text-xs leading-5 text-slate-400">{feature.description}</p>
+                <p className="description leading-6 text-slate-400">{feature.description}</p>
               </article>
             ))}
           </div>
@@ -203,7 +203,7 @@ export default function Home() {
                 </div>
                 <div className="flex flex-grow flex-col p-6">
                   <h3 className="truncate text-lg font-semibold text-white">{project.title}</h3>
-                  <p className="mt-2 line-clamp-2 text-sm leading-6 text-slate-400">{project.description}</p>
+                  <p className="description mt-2 line-clamp-2 leading-6 text-slate-400">{project.description}</p>
                   <div className="mt-auto flex flex-wrap gap-2 pt-4">
                     {project.tech.split(",").map((tag) => (
                       <span key={tag.trim()} className="tag">{tag.trim()}</span>
@@ -217,7 +217,7 @@ export default function Home() {
       </section>
       {testimonials.length > 0 && (
         <section className="section"><Heading label="Client reviews" title="What clients say" />
-          <div className="grid gap-6 md:grid-cols-3">{testimonials.map((t) => <figure key={t.name} className="card"><blockquote>{t.quote}</blockquote><figcaption className="mt-4 text-sm">{t.name}, {t.role}</figcaption></figure>)}</div>
+          <div className="grid gap-6 md:grid-cols-3">{testimonials.map((t) => <figure key={t.name} className="card"><blockquote className="description">{t.quote}</blockquote><figcaption className="mt-4 text-sm">{t.name}, {t.role}</figcaption></figure>)}</div>
         </section>
       )}
       <section className="section border-t border-white/5">
@@ -275,7 +275,7 @@ export default function Home() {
                     <path d="M10 4v12M4 10h12" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" />
                   </svg>
                 </summary>
-                <p className="mt-4 max-w-3xl border-t border-slate-800/70 pt-4 leading-7 text-slate-400">
+                <p className="description mt-4 max-w-3xl border-t border-slate-800/70 pt-4 leading-7 text-slate-400">
                   {answer}
                 </p>
               </details>

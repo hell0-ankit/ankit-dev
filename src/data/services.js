@@ -14,7 +14,7 @@ const s = (slug, title, summary, bestFor, tags, need, overview, included, quotat
 
 export const services = [
   s("custom-website", "Custom Business Website", "A fast, secure website built from scratch to match your unique business brand.", "Brands and professionals who want custom design, fast loading and no theme restrictions.",
-    ["Custom Design", "Mobile Ready", "Fast Load"], "Your logo, content and a few websites you like.",
+    ["Custom Code", "Mobile Ready", "Fast Load"], "Your logo, content and a few websites you like.",
     "A custom business website gives your brand a clear, professional home online. Rather than forcing your content into a pre-made theme, the page structure and visual design are shaped around your services, audience and goals.",
     ["Page structure planned around your business", "Responsive layouts for mobile, tablet and desktop", "Custom visual styling and reusable page sections", "Contact and inquiry path for prospective customers", "Launch handover with website access and files"],
     "/Course_Website_Quotation-ankit.pdf", "/images/services-consultation.png", "/images/custom_business_website_banner.webp"),

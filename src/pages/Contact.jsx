@@ -30,7 +30,7 @@ export default function Contact() {
               <h1 className="max-w-xl text-4xl leading-tight sm:text-5xl">
                 Let’s talk about <span className="grad">your next project.</span>
               </h1>
-              <p className="mt-5 max-w-xl text-base leading-7 text-slate-300">
+              <p className="description mt-5 max-w-xl leading-7 text-slate-300">
                 Have an idea for a website, online store or web application? Share a few details and I’ll help you work out a practical way to move forward.
               </p>
 
@@ -39,7 +39,7 @@ export default function Contact() {
                 <a className="mt-2 inline-block font-semibold text-white transition hover:text-cyan-300" href={`mailto:${site.email}`}>
                   {site.email}
                 </a>
-                <p className="mt-2 text-sm leading-6 text-slate-400">
+                <p className="description mt-2 leading-6 text-slate-400">
                   Prefer email? You can write directly, or use the form and send your project details by email.
                 </p>
               </div>
@@ -52,7 +52,7 @@ export default function Contact() {
                       <span className="number-badge">{number}</span>
                       <div>
                         <h3 className="font-semibold text-white">{title}</h3>
-                        <p className="mt-1 text-sm leading-6 text-slate-400">{description}</p>
+                        <p className="description mt-1 leading-6 text-slate-400">{description}</p>
                       </div>
                     </li>
                   ))}
@@ -62,7 +62,7 @@ export default function Contact() {
 
             <div id="contact" className="self-start">
               <InquiryForm initialService={params.get("service") || ""} includeCustomInquiry />
-              <p className="mt-4 px-1 text-xs leading-5 text-slate-500">
+              <p className="description mt-4 px-1 leading-6 text-slate-500">
                 This form opens your email app to send the enquiry; it does not save information on this website.
               </p>
             </div>
@@ -78,7 +78,7 @@ export default function Contact() {
             ].map(([title, description]) => (
               <div key={title} className="sm:border-l sm:border-slate-800 sm:pl-6 first:sm:border-0 first:sm:pl-0">
                 <h2 className="font-semibold text-white">{title}</h2>
-                <p className="mt-2 text-sm leading-6 text-slate-400">{description}</p>
+                <p className="description mt-2 leading-6 text-slate-400">{description}</p>
               </div>
             ))}
           </div>

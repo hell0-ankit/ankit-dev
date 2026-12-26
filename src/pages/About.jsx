@@ -4,7 +4,7 @@ const aboutFeatures = [
   {
     title: "3+ Years Experience",
     description: "Proven track record delivering successful freelance web projects.",
-    iconSrc: "/images/icons/3-years_experience.png",
+    iconSrc: "/images/icons/experience.png",
   },
   {
     title: "On-Time Delivery",
@@ -95,7 +95,7 @@ export default function About() {
               <h1 className="text-3xl leading-tight sm:text-4xl lg:text-5xl">
                 Turning Business Ideas Into <span className="grad">Fast, Reliable Websites.</span>
               </h1>
-              <p className="my-5 max-w-xl text-base leading-7 text-slate-300 md:text-lg">
+              <p className="description my-5 max-w-xl leading-7 text-slate-300">
                 Hi, I'm Ankit Singh, a freelance web developer with 3+ years of industry experience. I have successfully delivered a wide range of freelance web projects for businesses and individuals, focusing on clean design, smooth performance, and on-time delivery.
               </p>
             </div>
@@ -103,11 +103,11 @@ export default function About() {
           <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {aboutFeatures.map((feature) => (
               <article key={feature.title} className="rounded-xl border border-slate-700/70 bg-slate-900/75 p-4 transition hover:border-cyan-400/40">
-                <span className="mb-3 flex h-[70px] w-[70px] items-center justify-center rounded-full border border-cyan-400/30 bg-cyan-400/5">
-                  <img src={feature.iconSrc} alt="" className="h-[50px] w-[50px] object-contain" />
+                <span className="mb-3 flex h-[60px] w-[60px] items-center justify-center rounded-full border border-cyan-400/30 bg-cyan-400/5">
+                  <img src={feature.iconSrc} alt="" className="h-[50px] w-[50px] p-2 object-contain" />
                 </span>
                 <h2 className="mb-1 text-sm font-semibold leading-5">{feature.title}</h2>
-                <p className="text-xs leading-5 text-slate-400">{feature.description}</p>
+                <p className="description leading-6 text-slate-400">{feature.description}</p>
               </article>
             ))}
           </div>
@@ -144,7 +144,7 @@ export default function About() {
                 <div className="px-5 py-7 sm:px-9 sm:py-9">
                   <section>
                     <h4 className="border-b border-slate-400 pb-2 text-xs font-bold uppercase tracking-[0.18em]">Professional Summary</h4>
-                    <p className="mt-4 text-[15px] leading-7 text-slate-700">
+                    <p className="description mt-4 leading-7 text-slate-700">
                       Python Backend Engineer with 1+ years of development experience, focused on Django, DRF and FastAPI. Experienced in REST API development, JWT authentication, PostgreSQL, Docker, Redis and Celery, with hands-on knowledge of monolithic and modular application structures.
                     </p>
                   </section>
@@ -161,7 +161,7 @@ export default function About() {
                             </div>
                             <p className="shrink-0 text-xs text-slate-600">{job.period}</p>
                           </div>
-                          <ul className="mt-3 space-y-1.5 text-[14px] leading-6 text-slate-700">
+                          <ul className="description mt-3 space-y-1.5 leading-6 text-slate-700">
                             {job.points.map((point) => (
                               <li key={point} className="pl-4 -indent-4">— {point}</li>
                             ))}
@@ -181,7 +181,7 @@ export default function About() {
                             <p className="text-xs font-semibold text-slate-500">{project.type}</p>
                           </div>
                           <p className="mt-1 text-xs leading-5 text-slate-600">{project.stack}</p>
-                          <ul className="mt-2 space-y-1.5 text-[14px] leading-6 text-slate-700">
+                          <ul className="description mt-2 space-y-1.5 leading-6 text-slate-700">
                             {project.points.map((point) => (
                               <li key={point} className="pl-4 -indent-4">— {point}</li>
                             ))}
@@ -199,7 +199,7 @@ export default function About() {
                       {resumeSkills.map((skill) => (
                         <div key={skill.name}>
                           <h5 className="text-sm font-bold text-slate-950">{skill.name}</h5>
-                          <p className="mt-1 text-[13px] leading-5 text-slate-700">{skill.items}</p>
+                          <p className="description mt-1 leading-6 text-slate-700">{skill.items}</p>
                         </div>
                       ))}
                     </div>
@@ -209,8 +209,8 @@ export default function About() {
                     <h4 className="border-b border-slate-400 pb-2 text-xs font-bold uppercase tracking-[0.18em]">Education</h4>
                     <div className="mt-4">
                       <h5 className="text-sm font-bold leading-5 text-slate-950">Master of Computer Applications</h5>
-                      <p className="mt-1 text-[13px] leading-5 text-slate-700">Graphic Era (Deemed to be University)</p>
-                      <p className="mt-1 text-xs leading-5 text-slate-600">Pursuing · Expected 2027<br />Distance Learning</p>
+                      <p className="description mt-1 leading-6 text-slate-700">Graphic Era (Deemed to be University)</p>
+                      <p className="description mt-1 leading-6 text-slate-600">Pursuing · Expected 2027<br />Distance Learning</p>
                     </div>
                   </section>
 
@@ -218,13 +218,13 @@ export default function About() {
                     <h4 className="border-b border-slate-400 pb-2 text-xs font-bold uppercase tracking-[0.18em]">Certification</h4>
                     <div className="mt-4">
                       <h5 className="text-sm font-bold leading-5 text-slate-950">Web Development</h5>
-                      <p className="mt-1 text-[13px] leading-5 text-slate-700">Ducat – The IT Training School</p>
+                      <p className="description mt-1 leading-6 text-slate-700">Ducat – The IT Training School</p>
                     </div>
                   </section>
 
                   <section className="mt-8">
                     <h4 className="border-b border-slate-400 pb-2 text-xs font-bold uppercase tracking-[0.18em]">Availability</h4>
-                    <p className="mt-4 text-[13px] leading-5 text-slate-700">Open to backend development opportunities and relocation.</p>
+                    <p className="description mt-4 leading-6 text-slate-700">Open to backend development opportunities and relocation.</p>
                   </section>
                 </aside>
               </div>

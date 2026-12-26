@@ -35,7 +35,7 @@ export default function InquiryForm({ initialService = "", fixedService = null, 
         <h2 className={`mt-2 text-white ${compact ? "text-xl" : "text-2xl"}`}>
           {compact ? "Let’s discuss your project" : "Tell me about your project"}
         </h2>
-        <p className="mt-2 text-sm leading-6 text-slate-400">
+        <p className="description mt-2 leading-6 text-slate-400">
           {compact ? "Share the essentials and I’ll follow up." : "Share a few details and I’ll get back to you to discuss the next steps."}
         </p>
       </div>
@@ -76,9 +76,9 @@ export default function InquiryForm({ initialService = "", fixedService = null, 
         )}
         <div className={`flex flex-wrap gap-2 ${compact ? "flex-col" : ""}`}>
           {site.whatsapp && (
-            <button className={`btn text-center ${compact ? "w-full px-4 py-2.5 text-sm" : ""}`} type="submit" value="whatsapp">Send on WhatsApp</button>
+            <button className={`btn text-center ${compact ? "w-full" : ""}`} type="submit" value="whatsapp">Send on WhatsApp</button>
           )}
-          <button className={`btn-ghost text-center ${compact ? "w-full px-4 py-2.5 text-sm" : ""}`} type="submit" value="email">Send inquiry by email</button>
+          <button className={`btn-ghost text-center ${compact ? "w-full" : ""}`} type="submit" value="email">Send inquiry by email</button>
         </div>
         <p role="status" aria-live="polite" className="text-sm text-amber-300">{status}</p>
       </form>

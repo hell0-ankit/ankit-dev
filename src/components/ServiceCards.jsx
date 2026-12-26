@@ -7,7 +7,7 @@ export default function ServiceCards({ items }) {
         <Link key={s.slug} to={`/services/${s.slug}`} className="card flex h-full flex-col">
           <img src={s.image} alt="" loading="lazy" className="mb-4 aspect-video w-full rounded-xl" />
           <h3 className="mb-2 text-xl">{s.title}</h3>
-          <p className="mb-4 text-sm text-slate-400">{s.summary}</p>
+          <p className="description mb-4 text-slate-400">{s.summary}</p>
           <div className="mt-auto flex flex-wrap gap-2">{s.tags.map((t) => <span key={t} className="tag">{t}</span>)}</div>
         </Link>
       ))}

@@ -8,12 +8,13 @@
 }
 @layer components {
   .section { @apply mx-auto max-w-6xl px-5 py-16; }
+  .description { @apply text-sm sm:text-[15px] md:text-base; }
   .about-grid {
     background-image: theme("backgroundImage.site-grid");
     background-size: 56px 56px;
   }
-  .btn { @apply inline-block rounded-xl bg-gradient-to-r from-indigo-500 to-cyan-500 px-6 py-3 font-semibold text-white transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-cyan-500/20; }
-  .btn-ghost { @apply inline-block rounded-xl border border-white/15 px-6 py-3 font-semibold transition hover:border-cyan-400; }
+  .btn { @apply inline-flex h-10 items-center justify-center rounded-lg bg-gradient-to-r from-indigo-500 to-cyan-500 px-4 py-0 text-sm font-semibold text-white transition hover:-translate-y-0.5 hover:shadow-lg hover:shadow-cyan-500/20; }
+  .btn-ghost { @apply inline-flex h-10 items-center justify-center rounded-lg border border-white/15 px-4 py-0 text-sm font-semibold transition hover:border-cyan-400; }
   .number-badge { @apply inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-cyan-400/25 bg-cyan-400/10 font-mono text-xs font-bold text-cyan-300; }
   .card { @apply block rounded-2xl border border-white/10 bg-site-card p-6 transition hover:border-indigo-400/60; }
   .tag { @apply rounded-md border border-white/10 bg-white/5 px-2 py-1 font-mono text-xs text-slate-300; }

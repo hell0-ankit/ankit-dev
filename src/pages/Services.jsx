@@ -22,13 +22,13 @@ export default function Services() {
               <h1 className="text-4xl leading-tight sm:text-5xl lg:text-6xl">
                 Practical digital services built around <span className="grad">your business.</span>
               </h1>
-              <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-200">
+              <p className="description mt-6 max-w-2xl leading-7 text-slate-200">
                 From a focused landing page to a complete web application, I help businesses plan, build, launch and maintain dependable digital products.
               </p>
             </div>
             <div className="absolute bottom-5 right-5 hidden rounded-lg border border-white/15 bg-site-body/80 px-4 py-3 backdrop-blur sm:block">
               <p className="text-xs font-semibold uppercase tracking-wider text-cyan-300">Project planning</p>
-              <p className="mt-1 text-xs text-slate-300">Clear scope. Regular feedback.</p>
+              <p className="description mt-1 leading-5 text-slate-300">Clear scope. Regular feedback.</p>
             </div>
           </div>
         </section>
@@ -39,7 +39,7 @@ export default function Services() {
               <p className="text-xs font-bold uppercase tracking-[0.18em] text-cyan-400">What I can build</p>
               <h2 className="mt-3 text-3xl sm:text-4xl">Choose the right solution</h2>
             </div>
-            <p className="max-w-md text-sm leading-6 text-slate-400">
+            <p className="description max-w-md leading-6 text-slate-400">
               Not sure which option fits? Send me a brief description of your idea and I’ll recommend the simplest, most practical approach.
             </p>
           </div>
@@ -69,7 +69,7 @@ export default function Services() {
                   <h3 className="text-xl text-white transition hover:text-cyan-300 sm:text-2xl">
                     <Link to={`/services/${service.slug}`}>{service.title}</Link>
                   </h3>
-                  <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-400">{service.summary}</p>
+                  <p className="description mt-2 max-w-2xl leading-6 text-slate-400">{service.summary}</p>
                   <div className="mt-3 flex flex-wrap gap-2">
                     {service.tags.map((tag) => (
                       <span key={tag} className="rounded-full border border-cyan-400/25 bg-cyan-400/5 px-2.5 py-1 text-xs font-medium text-cyan-200">
@@ -80,7 +80,7 @@ export default function Services() {
                 </div>
                 <Link
                   to={`/services/${service.slug}`}
-                  className="inline-flex h-11 w-fit items-center justify-center rounded-lg border border-slate-700 px-4 text-sm font-semibold text-slate-200 transition hover:border-cyan-400 hover:text-cyan-300"
+                  className="inline-flex h-10 w-fit items-center justify-center rounded-lg border border-slate-700 px-4 text-sm font-semibold text-slate-200 transition hover:border-cyan-400 hover:text-cyan-300"
                 >
                   View details
                 </Link>
@@ -109,7 +109,7 @@ export default function Services() {
                       <span className="number-badge">{number}</span>
                       <h3 className="text-lg text-white">{title}</h3>
                     </div>
-                    <p className="text-sm leading-6 text-slate-400">{description}</p>
+                    <p className="description leading-6 text-slate-400">{description}</p>
                   </li>
                 ))}
               </ol>
@@ -132,7 +132,7 @@ export default function Services() {
               ].map(([title, description]) => (
                 <div key={title} className="border-l border-slate-700 pl-5">
                   <h3 className="font-semibold text-white">{title}</h3>
-                  <p className="mt-2 text-sm leading-6 text-slate-400">{description}</p>
+                  <p className="description mt-2 leading-6 text-slate-400">{description}</p>
                 </div>
               ))}
             </div>
