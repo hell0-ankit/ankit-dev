@@ -84,8 +84,8 @@ export default function About() {
             <div className="relative isolate">
               <div aria-hidden="true" className="absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-br from-indigo-500/20 via-blue-500/10 to-cyan-400/15 blur-2xl" />
               <img
-                src="/images/services-consultation.png"
-                alt="Illustration of a custom website interface"
+                src="/images/about_me.webp"
+                alt="Colleagues joining hands together"
                 loading="lazy"
                 className="w-full rounded-2xl border border-white/10 bg-site-image shadow-2xl shadow-blue-950/40"
               />

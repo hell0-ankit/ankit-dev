@@ -24,7 +24,7 @@ export default function ServiceDetail() {
       <>
         <section className="relative isolate min-h-[560px] overflow-hidden border-b border-white/5 bg-site-section lg:min-h-[620px]">
           <img
-            src={service.image}
+            src={service.bannerImage || service.image}
             alt=""
             aria-hidden="true"
             className="absolute inset-0 -z-20 h-full w-full object-cover object-center"

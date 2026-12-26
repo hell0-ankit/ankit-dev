@@ -6,32 +6,29 @@ export default function Services() {
   return (
     <Page title="Services">
       <>
-        <section className="relative isolate overflow-hidden border-b border-white/5">
-          <div aria-hidden="true" className="about-grid absolute inset-0 -z-10 opacity-80" />
-          <div aria-hidden="true" className="absolute -left-28 top-20 -z-10 h-72 w-72 rounded-full bg-blue-500/10 blur-3xl" />
-          <div className="mx-auto max-w-6xl px-5 py-16 lg:py-24">
-            <div className="grid items-end gap-10 lg:grid-cols-[1fr_0.45fr]">
-              <div>
-                <p className="label">Services</p>
-                <h1 className="max-w-4xl text-4xl leading-tight sm:text-5xl lg:text-6xl">
-                  Practical digital services built around <span className="grad">your business.</span>
-                </h1>
-                <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-300">
-                  From a focused landing page to a complete web application, I help businesses plan, build, launch and maintain dependable digital products.
-                </p>
-              </div>
-              <div className="relative isolate">
-                <div aria-hidden="true" className="absolute -inset-3 -z-10 rounded-[1.5rem] bg-gradient-to-br from-blue-500/20 via-cyan-400/10 to-indigo-500/20 blur-xl" />
-                <img
-                  src="/images/services-consultation.png"
-                  alt="Team discussing a digital product around a computer"
-                  className="aspect-[4/3] w-full rounded-2xl border border-white/15 object-cover shadow-2xl shadow-black/30"
-                />
-                <div className="absolute bottom-4 left-4 rounded-lg border border-white/15 bg-site-section/90 px-4 py-3 backdrop-blur">
-                  <p className="text-xs font-semibold uppercase tracking-wider text-cyan-300">Project planning</p>
-                  <p className="mt-1 text-xs text-slate-300">Clear scope. Regular feedback.</p>
-                </div>
-              </div>
+        <section className="relative isolate min-h-[440px] overflow-hidden border-b border-white/5 bg-site-section">
+          <img
+            src="/images/services-consultation.png"
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+          />
+          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-r from-site-body/95 via-site-body/85 to-site-body/60" />
+          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-gradient-to-t from-site-body/65 via-transparent to-site-body/20" />
+          <div aria-hidden="true" className="about-grid absolute inset-0 -z-10 opacity-40" />
+          <div className="relative mx-auto flex min-h-[440px] max-w-6xl items-center px-5 py-16 lg:py-24">
+            <div className="max-w-4xl">
+              <p className="label">Services</p>
+              <h1 className="text-4xl leading-tight sm:text-5xl lg:text-6xl">
+                Practical digital services built around <span className="grad">your business.</span>
+              </h1>
+              <p className="mt-6 max-w-2xl text-lg leading-8 text-slate-200">
+                From a focused landing page to a complete web application, I help businesses plan, build, launch and maintain dependable digital products.
+              </p>
+            </div>
+            <div className="absolute bottom-5 right-5 hidden rounded-lg border border-white/15 bg-site-body/80 px-4 py-3 backdrop-blur sm:block">
+              <p className="text-xs font-semibold uppercase tracking-wider text-cyan-300">Project planning</p>
+              <p className="mt-1 text-xs text-slate-300">Clear scope. Regular feedback.</p>
             </div>
           </div>
         </section>
