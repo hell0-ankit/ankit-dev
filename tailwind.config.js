@@ -1,4 +1,70 @@
 export default {
   content: ["./index.html", "./src/**/*.{js,jsx}"],
-  theme: { extend: { fontFamily: { sans: ["Inter", "sans-serif"], mono: ['"JetBrains Mono"', "monospace"] } } },
+  theme: {
+    extend: {
+      colors: {
+        site: {
+          body: "#07090f",
+          header: "#080a12",
+          section: "#080b14",
+          image: "#0d1220",
+          panel: "#0d131f",
+          "panel-deep": "#0b0f19",
+          card: "#111626",
+          field: "#0b0f1a",
+          menu: "#0d111d",
+          control: "#111827",
+          footer: "#060810",
+          brand: "#0d1830",
+          paper: "#f4f1e8",
+        },
+        slate: {
+          100: "#f1f5f9",
+          200: "#e2e8f0",
+          300: "#cbd5e1",
+          400: "#94a3b8",
+          500: "#64748b",
+          600: "#475569",
+          700: "#334155",
+          800: "#1e293b",
+          900: "#0f172a",
+          950: "#020617",
+        },
+        cyan: {
+          200: "#a5f3fc",
+          300: "#67e8f9",
+          400: "#22d3ee",
+          500: "#06b6d4",
+        },
+        blue: {
+          300: "#93c5fd",
+          400: "#60a5fa",
+          500: "#3b82f6",
+          600: "#2563eb",
+          950: "#172554",
+        },
+        indigo: {
+          400: "#818cf8",
+          500: "#6366f1",
+        },
+        emerald: {
+          300: "#6ee7b7",
+          400: "#34d399",
+        },
+      },
+      backgroundImage: {
+        "site-grid": "linear-gradient(rgba(148, 163, 184, 0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(148, 163, 184, 0.055) 1px, transparent 1px)",
+        "about-glow": "radial-gradient(ellipse at 18% 50%, rgba(59, 130, 246, 0.15), transparent 38%), radial-gradient(ellipse at 90% 8%, rgba(99, 102, 241, 0.14), transparent 36%)",
+        "about-glow-soft": "radial-gradient(ellipse at 18% 50%, rgba(59, 130, 246, 0.12), transparent 38%), radial-gradient(ellipse at 90% 8%, rgba(99, 102, 241, 0.12), transparent 36%)",
+        "hero-image-overlay": "linear-gradient(to top, rgba(7, 9, 15, 0.3), transparent 65%, rgba(165, 243, 252, 0.05))",
+      },
+      boxShadow: {
+        "brand-mark": "0 0 18px rgba(59, 130, 246, 0.12)",
+        "primary-action": "0 10px 30px rgba(37, 99, 235, 0.18)",
+        "service-number": "0 6px 20px rgba(34, 211, 238, 0.08)",
+        "resume-paper": "0 24px 60px rgba(0, 0, 0, 0.28)",
+      },
+      fontFamily: { sans: ["Inter", "sans-serif"], mono: ['"JetBrains Mono"', "monospace"] },
+    },
+  },
 };

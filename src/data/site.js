@@ -1,8 +1,8 @@
 // Add your details here. Empty values stay hidden.
 export const site = {
   name: "Ankit.dev",
-  whatsapp: "", // country code + number, digits only
-  email: "",
+  whatsapp: "917827298687", // country code + number, digits only
+  email: "ankitbohra660@gmail.com",
   social: { GitHub: "", LinkedIn: "" },
   resume: "", // e.g. "/resume.pdf" after placing the file in public/
 };
