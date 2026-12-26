@@ -5,7 +5,6 @@ import About from "./pages/About";
 import Contact from "./pages/Contact";
 import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
-import Portfolio from "./pages/Portfolio";
 import ServiceDetail from "./pages/ServiceDetail";
 import Services from "./pages/Services";
 import "./index.css";
@@ -18,7 +17,6 @@ createRoot(document.getElementById("root")).render(
         <Route path="about" element={<About />} />
         <Route path="services" element={<Services />} />
         <Route path="services/:slug" element={<ServiceDetail />} />
-        <Route path="portfolio" element={<Portfolio />} />
         <Route path="contact" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
       </Route>

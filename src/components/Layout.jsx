@@ -32,10 +32,10 @@ export default function Layout() {
 
   return (
     <>
-      <header className="border-b border-slate-800/60 bg-[#080a12]">
+      <header className="border-b border-slate-800/60 bg-site-header">
         <nav className="relative mx-auto flex h-[104px] max-w-6xl items-center px-5">
           <Link to="/" className="flex shrink-0 items-center gap-3 font-display text-xl font-bold text-white">
-            <span className="flex h-10 w-10 items-center justify-center rounded-lg border-2 border-blue-500/80 bg-[#0d1830] text-cyan-300 shadow-[0_0_18px_rgba(59,130,246,0.12)]">
+            <span className="flex h-10 w-10 items-center justify-center rounded-lg border-2 border-blue-500/80 bg-site-brand text-cyan-300 shadow-brand-mark">
               <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-6 w-6">
                 <path d="m8.5 7-4 5 4 5M15.5 7l4 5-4 5M13.5 4l-3 16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
@@ -65,7 +65,7 @@ export default function Layout() {
 
           <div
             id="primary-navigation"
-            className={`${open ? "flex" : "hidden"} absolute left-0 right-0 top-full z-50 max-h-[calc(100vh-104px)] flex-col gap-1 overflow-y-auto border-b border-slate-800 bg-[#080a12] px-5 py-5 lg:relative lg:left-auto lg:right-auto lg:top-auto lg:ml-auto lg:max-h-none lg:flex lg:flex-row lg:items-center lg:gap-6 lg:overflow-visible lg:border-0 lg:bg-transparent lg:px-0 lg:py-0`}
+            className={`${open ? "flex" : "hidden"} absolute left-0 right-0 top-full z-50 max-h-[calc(100vh-104px)] flex-col gap-1 overflow-y-auto border-b border-slate-800 bg-site-header px-5 py-5 lg:relative lg:left-auto lg:right-auto lg:top-auto lg:ml-auto lg:max-h-none lg:flex lg:flex-row lg:items-center lg:gap-8 lg:overflow-visible lg:border-0 lg:bg-transparent lg:px-0 lg:py-0`}
           >
             <NavLink to="/" end className={navLinkClass}>Home</NavLink>
             <NavLink to="/about" className={navLinkClass}>About</NavLink>
@@ -110,7 +110,7 @@ export default function Layout() {
 
               <div
                 id="services-submenu"
-                className={`${servicesOpen ? "block" : "hidden"} mt-1 rounded-lg border border-slate-800/80 bg-[#0d111d] p-2 lg:absolute lg:left-1/2 lg:top-full lg:mt-2 lg:w-[560px] lg:-translate-x-1/2 lg:rounded-xl lg:border-slate-700/80 lg:p-3 lg:shadow-2xl lg:shadow-black/50`}
+                className={`${servicesOpen ? "block" : "hidden"} mt-1 rounded-lg border border-slate-800/80 bg-site-menu p-2 lg:absolute lg:left-1/2 lg:top-full lg:mt-2 lg:w-[560px] lg:-translate-x-1/2 lg:rounded-xl lg:border-slate-700/80 lg:p-3 lg:shadow-2xl lg:shadow-black/50`}
               >
                 <div className="mb-2 hidden items-center justify-between px-2 pt-1 lg:flex">
                   <p className="text-xs font-bold uppercase tracking-widest text-slate-500">Explore services</p>
@@ -138,20 +138,19 @@ export default function Layout() {
                 </Link>
               </div>
             </div>
-            <NavLink to="/portfolio" className={navLinkClass}>Portfolio</NavLink>
-
-            <div className="mt-3 flex flex-col gap-3 lg:ml-5 lg:mt-0 lg:flex-row">
+            <div className="mt-3 flex flex-col gap-3 lg:ml-8 lg:mt-0 lg:flex-row lg:gap-4">
               <a
-                href={site.resume || "/resume.pdf"}
-                className="flex h-12 items-center justify-center gap-2 rounded-xl border border-white/10 bg-[#111827] px-5 font-semibold text-slate-100 transition hover:border-cyan-400/60"
-                {...(site.resume ? { download: true } : {})}
+                href={site.resume || "/ankit_singh.pdf"}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex h-12 items-center justify-center gap-2 rounded-xl border border-white/10 bg-site-control px-5 font-semibold text-slate-100 transition hover:border-cyan-400/60"
               >
                 <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5 text-cyan-300">
                   <path d="M12 3v12m0 0 5-5m-5 5-5-5M5 16v3h14v-3" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
-                Biodata / CV
+                Resume
               </a>
-              <Link className="flex h-12 items-center justify-center rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-6 font-bold text-white shadow-[0_10px_30px_rgba(37,99,235,0.18)] transition hover:-translate-y-0.5 hover:brightness-110" to="/contact">
+              <Link className="flex h-12 items-center justify-center rounded-xl bg-gradient-to-r from-blue-600 to-blue-500 px-6 font-bold text-white shadow-primary-action transition hover:-translate-y-0.5 hover:brightness-110" to="/contact">
                 Start a Project
               </Link>
             </div>
@@ -159,13 +158,13 @@ export default function Layout() {
         </nav>
       </header>
       <main><Outlet /></main>
-      <footer className="relative overflow-hidden border-t border-slate-800/80 bg-[#060810] text-white">
+      <footer className="relative overflow-hidden border-t border-slate-800/80 bg-site-footer text-white">
         <div aria-hidden="true" className="pointer-events-none absolute -right-32 -top-40 h-96 w-96 rounded-full bg-blue-500/10 blur-3xl" />
         <div className="relative mx-auto max-w-6xl px-5 pb-8 pt-14">
           <div className="grid gap-10 pb-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_0.8fr_1.2fr_1.2fr]">
             <div>
               <Link to="/" className="mb-5 inline-flex items-center gap-3 font-display text-xl font-bold">
-                <span className="flex h-10 w-10 items-center justify-center rounded-lg border border-blue-500/70 bg-[#0d1830] text-cyan-300">
+                <span className="flex h-10 w-10 items-center justify-center rounded-lg border border-blue-500/70 bg-site-brand text-cyan-300">
                   <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-6 w-6">
                     <path d="m8.5 7-4 5 4 5M15.5 7l4 5-4 5M13.5 4l-3 16" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
                   </svg>
@@ -187,7 +186,6 @@ export default function Layout() {
                 <li><Link className="transition hover:text-cyan-300" to="/">Home</Link></li>
                 <li><Link className="transition hover:text-cyan-300" to="/about">About</Link></li>
                 <li><Link className="transition hover:text-cyan-300" to="/services">Services</Link></li>
-                <li><Link className="transition hover:text-cyan-300" to="/portfolio">Portfolio</Link></li>
               </ul>
             </div>
 
