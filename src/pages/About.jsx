@@ -2,8 +2,8 @@ import Page from "../components/Page";
 
 const aboutFeatures = [
   {
-    title: "3+ Years Experience",
-    description: "Proven track record delivering successful freelance web projects.",
+    title: "Industry Experience",
+    description: "Hands-on experience in designing and building websites.",
     iconSrc: "/images/icons/experience.png",
   },
   {
@@ -13,7 +13,7 @@ const aboutFeatures = [
   },
   {
     title: "Direct Communication",
-    description: "Talk directly with me from planning to final launch.",
+    description: "Talk directly with me from planning to successful final launch.",
     iconSrc: "/images/icons/direct-communication.png",
   },
   {
@@ -84,8 +84,8 @@ export default function About() {
             <div className="relative isolate">
               <div aria-hidden="true" className="absolute -inset-4 -z-10 rounded-[2rem] bg-gradient-to-br from-indigo-500/20 via-blue-500/10 to-cyan-400/15 blur-2xl" />
               <img
-                src="/images/about_me.webp"
-                alt="Colleagues joining hands together"
+                src="/images/about-me.webp"
+                alt="Team collaborating on a website project"
                 loading="lazy"
                 className="w-full rounded-2xl border border-white/10 bg-site-image shadow-2xl shadow-blue-950/40"
               />
@@ -96,7 +96,7 @@ export default function About() {
                 Turning Business Ideas Into <span className="grad">Fast, Reliable Websites.</span>
               </h1>
               <p className="description my-5 max-w-xl leading-7 text-slate-300">
-                Hi, I'm Ankit Singh, a freelance web developer with 3+ years of industry experience. I have successfully delivered a wide range of freelance web projects for businesses and individuals, focusing on clean design, smooth performance, and on-time delivery.
+                Hi, I'm Ankit Singh, a freelance web developer with industry experience in design and development. I've delivered a wide range of web projects for businesses and individuals, with a focus on clean design, smooth performance and on-time delivery.
               </p>
             </div>
           </div>
