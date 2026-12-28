@@ -14,8 +14,8 @@ const Heading = ({ label, title, description }) => (
 
 const aboutFeatures = [
   {
-    title: "3+ Years Experience",
-    description: "Proven track record delivering successful freelance web projects.",
+    title: "Industry Experience",
+    description: "Hands-on experience in designing and building websites.",
     iconSrc: "/images/icons/experience.png",
   },
   {
@@ -25,7 +25,7 @@ const aboutFeatures = [
   },
   {
     title: "Direct Communication",
-    description: "Talk directly with me from planning to final launch.",
+    description: "Talk directly with me from planning to successful final launch.",
     iconSrc: "/images/icons/direct-communication.png",
   },
   {
@@ -86,11 +86,11 @@ export default function Home() {
       <>
       <section className="section grid items-center gap-10 md:grid-cols-2 md:gap-14 lg:gap-16">
         <div>
-          <p className="label !mb-5">Taking new freelance projects</p>
-          <h1 className="text-4xl md:text-6xl">I Build Fast, Modern Websites for <span className="grad">Growing Businesses.</span></h1>
-          <p className="description my-6 leading-7 text-slate-400">Hi, I'm Ankit—I help startups and local businesses go online with clean informative websites, CMS setups, and scalable e-commerce stores.</p>
+          <p className="label !mb-5">Open for new projects</p>
+          <h1 className="text-4xl md:text-6xl">I Build Fast, Modern Websites for  <span className="grad">Growing Businesses.</span></h1>
+          <p className="description my-6 leading-7 text-slate-400">Let's take your business online with a website or online store that's simple, fast and easy to manage.</p>
           <div className="flex flex-wrap gap-3">
-            <Link className="btn" to="/contact#contact">Let's Talk</Link>
+            <Link className="btn" to="/services">Explore Services</Link>
           </div>
         </div>
         <div className="relative isolate">
@@ -123,7 +123,7 @@ export default function Home() {
               Turning Business Ideas Into <span className="grad">Fast, Reliable Websites.</span>
             </h2>
             <p className="description my-5 max-w-xl leading-7 text-slate-300">
-              Hi, I'm Ankit Singh, a freelance web developer with 3+ years of industry experience. I have successfully delivered a wide range of freelance web projects for businesses and individuals, focusing on clean design, smooth performance, and on-time delivery.
+              Hi, I'm Ankit Singh, a freelance web developer with industry experience in design and development. I've delivered a wide range of web projects for businesses and individuals, with a focus on clean design, smooth performance and on-time delivery.
             </p>
           </div>
           </div>
@@ -148,9 +148,9 @@ export default function Home() {
       </section>
       <section className="section border-t border-white/5">
         <Heading
-          label="Services I offer"
-          title="Digital solutions for startups and businesses"
-          description="Practical, reliable web solutions tailored to your business goals and ready to grow with you."
+          label="Our Services"
+          title="Simple Solutions To Take Your Business Online"
+          description="Reliable web solutions built around your business goals and ready to grow with you."
         />
         <ServiceCards items={services} />
       </section>
